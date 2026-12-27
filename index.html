@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Textile Lab — Fabric &amp; Garment Anatomy Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">Digital Swatch Book &amp; Material Archive</p>
+    <h1>Textile Lab</h1>
+    <p class="subtitle">
+      An interactive reference exploring drape, breathability, sustainability, and ideal silhouettes across modern and traditional Korean heritage textiles. Click any swatch to inspect its full profile.
+    </p>
+
+    <div class="filters" role="group" aria-label="Filter textiles">
+      <button class="filter-btn active" data-filter="all">All Fabrics</button>
+      <button class="filter-btn" data-filter="heritage">Korean Heritage</button>
+      <button class="filter-btn" data-filter="sheer">Sheer &amp; Light</button>
+      <button class="filter-btn" data-filter="structured">Structured</button>
+      <button class="filter-btn" data-filter="sustainable">High Sustainability</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="fabric-grid" class="grid" aria-live="polite">
+
+      <!-- Fabric 1 -->
+      <article class="card"
+        data-category="heritage sheer"
+        data-name="Silk Organza (Oksa / Myeongju)"
+        data-origin="Korean Heritage · Natural Filament"
+        data-drape="Crisp, architectural hold"
+        data-breathability="High (85%)"
+        data-sustainability="78"
+        data-weight="35–60 GSM (Ultra-light)"
+        data-silhouette="Sheer cheollik overcoats, sculpted jeogori sleeves, layered evening overlays."
+        data-notes="Delicate yet surprisingly structured—holds volume away from the body without feeling heavy, creating the signature airy silhouette in modern Hanbok layering.">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\textile lab\s01.jpg" alt="Silk Organza texture" />
+          <span class="badge">Sheer</span>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Natural Filament · 35–60 GSM</span>
+          <h2>Silk Organza</h2>
+          <p class="card-snippet">Crisp, translucent weave that holds sculptural volume in layered outerwear.</p>
+          <span class="inspect-link">Inspect specs &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Fabric 2 -->
+      <article class="card"
+        data-category="heritage sheer sustainable"
+        data-name="Mosi (Korean Ramie)"
+        data-origin="Korean Heritage · Bast Fiber"
+        data-drape="Airy, lightly stiff"
+        data-breathability="Very High (96%)"
+        data-sustainability="94"
+        data-weight="60–110 GSM (Lightweight)"
+        data-silhouette="Summer jeogori blouses, breezy wide trousers, minimalist wrap tunics."
+        data-notes="Traditionally woven in Hansan, Korea. Naturally antibacterial, UV-resistant, and cooler than linen—becomes softer with every wash while staying crisp in humid summers.">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\textile lab\s2.jpg" alt="Mosi Korean Ramie texture" />
+          <span class="badge">Heritage</span>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Bast Fiber · 60–110 GSM</span>
+          <h2>Mosi (Ramie)</h2>
+          <p class="card-snippet">Ultra-breathable traditional summer textile prized for crisp texture and longevity.</p>
+          <span class="inspect-link">Inspect specs &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Fabric 3 -->
+      <article class="card"
+        data-category="sheer sustainable"
+        data-name="Raw Washed Linen"
+        data-origin="Natural Plant Fiber · Flax"
+        data-drape="Relaxed, fluid slub"
+        data-breathability="High (90%)"
+        data-sustainability="92"
+        data-weight="140–210 GSM (Medium-light)"
+        data-silhouette="Cropped tie jackets, relaxed baji-inspired pants, everyday capsule shirts."
+        data-notes="Requires minimal water to grow and develops organic creases that give minimalist garments effortless movement and tactile depth.">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\textile lab\s3.jpg" alt="Raw Washed Linen texture" />
+          <span class="badge">Eco</span>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Flax Fiber · 140–210 GSM</span>
+          <h2>Raw Linen</h2>
+          <p class="card-snippet">Relaxed, breathable slub texture ideal for minimalist everyday layering.</p>
+          <span class="inspect-link">Inspect specs &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Fabric 4 -->
+      <article class="card"
+        data-category="structured sustainable"
+        data-name="Organic Cotton Twill"
+        data-origin="Twill Weave · Plant Fiber"
+        data-drape="Tailored, structured"
+        data-breathability="Medium (72%)"
+        data-sustainability="80"
+        data-weight="220–300 GSM (Medium-heavy)"
+        data-silhouette="Pleated wrap chima skirts, tailored git-collar vests, utility trousers."
+        data-notes="Diagonal rib weave resists wrinkling and holds sharp knife pleats cleanly, making it a workhorse textile for contemporary streetwear bottoms.">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\textile lab\s4.jpg" alt="Organic Cotton Twill texture" />
+          <span class="badge">Structured</span>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Twill Weave · 220–300 GSM</span>
+          <h2>Cotton Twill</h2>
+          <p class="card-snippet">Durable diagonal weave that holds sharp pleats and clean tailored lines.</p>
+          <span class="inspect-link">Inspect specs &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Fabric 5 -->
+      <article class="card"
+        data-category="heritage structured"
+        data-name="Jacquard Brocade (Dan)"
+        data-origin="Korean Heritage · Woven Motif"
+        data-drape="Heavy, sculptural"
+        data-breathability="Low–Medium (48%)"
+        data-sustainability="64"
+        data-weight="240–380 GSM (Heavyweight)"
+        data-silhouette="Statement cropped vests, formal goreum-tie bodices, structured clutches."
+        data-notes="Raised woven motifs catch light subtly without relying on printed surface dye. Best reserved for focal statement pieces paired against matte basics.">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\textile lab\s5.jpg"alt="Jacquard Brocade texture" />
+          <span class="badge">Statement</span>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Woven Motif · 240–380 GSM</span>
+          <h2>Jacquard Brocade</h2>
+          <p class="card-snippet">Rich woven surface patterns offering sculptural structure for focal pieces.</p>
+          <span class="inspect-link">Inspect specs &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Fabric 6 -->
+      <article class="card"
+        data-category="structured"
+        data-name="Raw Selvedge Denim"
+        data-origin="Heavy Twill · Indigo Cotton"
+        data-drape="Rigid, molds with wear"
+        data-breathability="Medium (60%)"
+        data-sustainability="68"
+        data-weight="340–450 GSM (Heavyweight)"
+        data-silhouette="Wide balloon baji jeans, boxy cropped jackets, asymmetric panel skirts."
+        data-notes="Tightly woven edges prevent fraying. Balances soft sheer layers like organza with sharp urban weight and long-term durability.">
+        <div class="img-wrap">
+          <img src="C:\Users\Aditi Suryawanshi\Desktop\textile lab\s6.jpg" alt="Raw Selvedge Denim texture" />
+          <span class="badge">Heavy</span>
+        </div>
+        <div class="card-body">
+          <span class="card-meta">Heavy Twill · 340–450 GSM</span>
+          <h2>Selvedge Denim</h2>
+          <p class="card-snippet">High-density indigo twill built for architectural volume and street longevity.</p>
+          <span class="inspect-link">Inspect specs &rarr;</span>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Modal Pop-up -->
+  <div id="fabric-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-img-wrap">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-content">
+          <p id="modal-origin" class="card-meta"></p>
+          <h2 id="modal-title"></h2>
+          <p id="modal-notes" class="modal-notes"></p>
+
+          <div class="spec-list">
+            <div class="spec-row">
+              <span>Drape</span>
+              <strong id="modal-drape"></strong>
+            </div>
+            <div class="spec-row">
+              <span>Breathability</span>
+              <strong id="modal-breathability"></strong>
+            </div>
+            <div class="spec-row">
+              <span>Weight</span>
+              <strong id="modal-weight"></strong>
+            </div>
+            <div class="spec-row sustainability-row">
+              <div class="sust-header">
+                <span>Sustainability Index</span>
+                <strong id="modal-sust-text"></strong>
+              </div>
+              <div class="progress-track">
+                <div id="modal-sust-bar" class="progress-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="best-for">
+            <span class="card-meta">Ideal Silhouettes</span>
+            <p id="modal-silhouette"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Curated by Aditi Suryawanshi &middot; Textile reference &amp; interactive frontend prototype.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
